@@ -1,7 +1,7 @@
 {
   "version": 1,
   "niche": "tech and AI tips for students",
-  "updated_at": "2026-11-29T00:37:12+00:00",
+  "updated_at": "2026-11-29T16:37:14+00:00",
   "topics": [
     {
       "topic": "Turn Messy Lecture Notes into an Anki Cloze Deck in 60 Seconds",
@@ -343,15 +343,20 @@
       "status": "uploaded",
       "video_id": "MtYxO4B_xE0",
       "privacy_status": "public"
+    },
+    {
+      "topic": "नया चैप्टर पढ़ने से पहले टेस्ट दें: 'प्री-टेस्टिंग' तकनीक",
+      "angle": "छात्र टेस्ट को सिर्फ तैयारी जांचने का जरिया मानते हैं, जबकि पढ़ने से ठीक पहले सवाल गलत करना दिमाग को सही जानकारी सोखने के लिए तैयार करता है।",
+      "why_it_matters": "इससे नया कॉन्सेप्ट पढ़ते वक्त गैर-जरूरी थ्योरी पर समय बर्बाद नहीं होता और दिमाग सीधे काम के उत्तर ढूंढने लगता है।",
+      "concrete_detail": "चैप्टर शुरू करने से ठीक पहले बैक-एक्सरसाइज के केवल 4 से 5 सवाल बिना थ्योरी पढ़े हल करने की कोशिश करें और गलत होने दें।",
+      "created_at": "2026-11-29T16:18:51+00:00",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "status": "uploaded",
+      "video_id": "fCj8ErRgvqY",
+      "privacy_status": "public"
     }
   ],
   "scripts": [
-    {
-      "topic": "One free tool that replaces three tech and AI tips apps",
-      "text": "Consolidating tools beats adding another app, because your notes stay in one searchable place. Every extra app adds a place to lose notes and a subscription to forget. The trick is simple: Pick a single free notes app, import two old documents, and delete the duplicate shortcuts. Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
-      "niche": "tech and AI tips for students",
-      "created_at": "2026-11-08T22:44:00+00:00"
-    },
     {
       "topic": "Why Ballpoint Pens Cause Hand Cramps Below a 60-Degree Angle",
       "text": "Writing fatigue in long exams is caused by the pen's brass collar scraping paper, not muscle weakness. Students can eliminate hand strain in 3-hour written exams simply by adjusting their pen tilt to engage rolling friction. The trick is simple: Keep the pen above 60 degrees relative to the paper so the tungsten carbide ball rolls instead of dragging the outer brass socket. Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
@@ -525,6 +530,12 @@
       "text": "Checking textbook solutions after sixty seconds creates an illusion of understanding that shatters in exam halls. When you peek early, your brain confuses recognition with actual mastery. Real problem-solving requires friction. When you get stuck, set a timer for 300 seconds; you must write down the given variables and at least two formula attempts before touching the answer key. This unassisted struggle rewires how your nervous system handles sudden mental blocks. Sitting in silence does not count as effort; only active pen-to-paper attempts build panic resilience under pressure. Open your current numerical assignment right now, pick one problem you avoided, and start your five-minute countdown.",
       "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
       "created_at": "2026-11-29T00:37:12+00:00"
+    },
+    {
+      "topic": "नया चैप्टर पढ़ने से पहले टेस्ट दें: 'प्री-टेस्टिंग' तकनीक",
+      "text": "छात्र टेस्ट को सिर्फ तैयारी जांचने का जरिया मानते हैं, जबकि पढ़ने से ठीक पहले सवाल गलत करना. इससे नया कॉन्सेप्ट पढ़ते वक्त गैर-जरूरी थ्योरी पर समय बर्बाद नहीं होता और दिमाग सीधे काम के उत्तर ढूंढने लगता है। The trick is simple: चैप्टर शुरू करने से ठीक पहले बैक-एक्सरसाइज के केवल 4 से 5 सवाल बिना थ्योरी पढ़े हल करने की कोशिश करें और गलत होने दें। Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "created_at": "2026-11-29T16:37:14+00:00"
     }
   ],
   "visuals": []
