@@ -1,7 +1,7 @@
 {
   "version": 1,
   "niche": "tech and AI tips for students",
-  "updated_at": "2026-11-29T16:37:14+00:00",
+  "updated_at": "2026-11-29T19:09:05+00:00",
   "topics": [
     {
       "topic": "Turn Messy Lecture Notes into an Anki Cloze Deck in 60 Seconds",
@@ -354,15 +354,20 @@
       "status": "uploaded",
       "video_id": "fCj8ErRgvqY",
       "privacy_status": "public"
+    },
+    {
+      "topic": "10-Minute NSDR Protocol to Beat the Afternoon Study Slump",
+      "angle": "Instead of fighting post-lunch fatigue with caffeine or losing two hours to a groggy nap, a structured 10-minute NSDR session resets mental stamina without sleep inertia.",
+      "why_it_matters": "Reclaims 2 to 3 high-focus study hours during the mid-afternoon energy dip without disrupting nighttime sleep quality.",
+      "concrete_detail": "Lie completely flat on a yoga mat or bed, play a guided 10-minute NSDR or Yoga Nidra track, and set a hard vibration-only backup alarm for 12 minutes.",
+      "created_at": "2026-11-29T19:00:15+00:00",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "status": "uploaded",
+      "video_id": "sVLdPp6gu1k",
+      "privacy_status": "public"
     }
   ],
   "scripts": [
-    {
-      "topic": "Why Ballpoint Pens Cause Hand Cramps Below a 60-Degree Angle",
-      "text": "Writing fatigue in long exams is caused by the pen's brass collar scraping paper, not muscle weakness. Students can eliminate hand strain in 3-hour written exams simply by adjusting their pen tilt to engage rolling friction. The trick is simple: Keep the pen above 60 degrees relative to the paper so the tungsten carbide ball rolls instead of dragging the outer brass socket. Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
-      "niche": "science facts, friction, inventions, theories, and discoveries for Indian audiences",
-      "created_at": "2026-11-09T04:33:41+00:00"
-    },
     {
       "topic": "Why Plastic Rulers Smear Gel Ink (And the Capillary Gap Fix)",
       "text": "Dragging your ruler across fresh ink is not what ruins your exam diagrams. Gel pens deposit liquid ink that sits on the paper surface, and pressing down flat plastic traps it instantly. Friction does not cause the smear. Capillary action pulls the wet ink into the microscopic gap between flat plastic and paper fibers. You can easily defeat this surface tension. Stick two layers of transparent tape 1 mm behind the beveled measurement edge on the ruler's underside to create a 0.3 mm air gap that breaks the ink meniscus. Blowing on the page will not protect your graphs. Flip your ruler over right now and apply those tape strips.",
@@ -536,6 +541,12 @@
       "text": "छात्र टेस्ट को सिर्फ तैयारी जांचने का जरिया मानते हैं, जबकि पढ़ने से ठीक पहले सवाल गलत करना. इससे नया कॉन्सेप्ट पढ़ते वक्त गैर-जरूरी थ्योरी पर समय बर्बाद नहीं होता और दिमाग सीधे काम के उत्तर ढूंढने लगता है। The trick is simple: चैप्टर शुरू करने से ठीक पहले बैक-एक्सरसाइज के केवल 4 से 5 सवाल बिना थ्योरी पढ़े हल करने की कोशिश करें और गलत होने दें। Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
       "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
       "created_at": "2026-11-29T16:37:14+00:00"
+    },
+    {
+      "topic": "10-Minute NSDR Protocol to Beat the Afternoon Study Slump",
+      "text": "A two-hour afternoon nap usually leaves your brain more sluggish than staying awake. Your body naturally drops its core temperature between two and four in the afternoon, triggering heavy mental fatigue. Instead of losing hours to sleep inertia, non-sleep deep rest shifts brain activity from beta waves to calm theta rhythms. Lie completely flat on a yoga mat or bed, play a guided 10-minute NSDR or Yoga Nidra track, and set a hard vibration-only backup alarm for 12 minutes. The common mistake is trying to fall asleep; staying loosely conscious prevents post-nap grogginess while restoring mental stamina. Search for a ten-minute NSDR track right now and download it before your afternoon session begins.",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "created_at": "2026-11-29T19:09:05+00:00"
     }
   ],
   "visuals": []
