@@ -1,7 +1,7 @@
 {
   "version": 1,
   "niche": "tech and AI tips for students",
-  "updated_at": "2026-11-29T19:09:05+00:00",
+  "updated_at": "2026-11-29T22:28:22+00:00",
   "topics": [
     {
       "topic": "Turn Messy Lecture Notes into an Anki Cloze Deck in 60 Seconds",
@@ -365,15 +365,20 @@
       "status": "uploaded",
       "video_id": "sVLdPp6gu1k",
       "privacy_status": "public"
+    },
+    {
+      "topic": "कॉन्सेप्ट समझने का रियलिटी चेक: 45-सेकंड का वॉइस नोट टेस्ट",
+      "angle": "किताब देखकर समझ आ जाना सिर्फ भ्रम है; बिना देखे 45 सेकंड में बोल पाना ही असली पकड़ का सबूत है।",
+      "why_it_matters": "यह दोबारा नोट्स पढ़ने के आलस को खत्म करता है और तुरंत बता देता है कि दिमाग में कौन-सा गैप रह गया है।",
+      "concrete_detail": "WhatsApp पर 'Message yourself' खोलें, बिना नोट्स देखे 45 सेकंड का ऑडियो समरी रिकॉर्ड करें और 1.5x स्पीड पर सुनकर छूटा हुआ 1 पॉइंट लिख लें।",
+      "created_at": "2026-11-29T22:13:07+00:00",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "status": "uploaded",
+      "video_id": "mM0RWsFstdg",
+      "privacy_status": "public"
     }
   ],
   "scripts": [
-    {
-      "topic": "Why Plastic Rulers Smear Gel Ink (And the Capillary Gap Fix)",
-      "text": "Dragging your ruler across fresh ink is not what ruins your exam diagrams. Gel pens deposit liquid ink that sits on the paper surface, and pressing down flat plastic traps it instantly. Friction does not cause the smear. Capillary action pulls the wet ink into the microscopic gap between flat plastic and paper fibers. You can easily defeat this surface tension. Stick two layers of transparent tape 1 mm behind the beveled measurement edge on the ruler's underside to create a 0.3 mm air gap that breaks the ink meniscus. Blowing on the page will not protect your graphs. Flip your ruler over right now and apply those tape strips.",
-      "niche": "science facts, friction, inventions, theories, and discoveries for Indian audiences",
-      "created_at": "2026-11-09T13:40:26+00:00"
-    },
     {
       "topic": "पेंसिल लीड ग्रेड (HB vs 2B) और पेपर GSM का मिलान: OMR शीट फटने से बचाएं",
       "text": "छात्र अक्सर गहरी लिखावट के लिए 2B/4B चुनते हैं, लेकिन 70-75 GSM वाली पतली नोटबुक या OMR शीट. परीक्षा में OMR बबल फटने या उत्तर पुस्तिका फटने से बचाता है, साथ ही मिटाने में लगने वाला समय आधा करता है। The trick is simple: स्क्रिप्ट में बताएं: 75 GSM पेपर पर HB/F ग्रेड; 100+ GSM स्केच पेपर पर ही 2B/4B इस्तेमाल करें। Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
@@ -547,7 +552,18 @@
       "text": "A two-hour afternoon nap usually leaves your brain more sluggish than staying awake. Your body naturally drops its core temperature between two and four in the afternoon, triggering heavy mental fatigue. Instead of losing hours to sleep inertia, non-sleep deep rest shifts brain activity from beta waves to calm theta rhythms. Lie completely flat on a yoga mat or bed, play a guided 10-minute NSDR or Yoga Nidra track, and set a hard vibration-only backup alarm for 12 minutes. The common mistake is trying to fall asleep; staying loosely conscious prevents post-nap grogginess while restoring mental stamina. Search for a ten-minute NSDR track right now and download it before your afternoon session begins.",
       "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
       "created_at": "2026-11-29T19:09:05+00:00"
+    },
+    {
+      "topic": "कॉन्सेप्ट समझने का रियलिटी चेक: 45-सेकंड का वॉइस नोट टेस्ट",
+      "text": "किताब देखकर समझ आ जाना सिर्फ भ्रम है; बिना देखे 45 सेकंड में बोल पाना ही असली पकड़. यह दोबारा नोट्स पढ़ने के आलस को खत्म करता है और तुरंत बता देता है कि दिमाग में कौन-सा गैप रह गया है। The trick is simple: WhatsApp पर 'Message yourself' खोलें, बिना नोट्स देखे 45 सेकंड का ऑडियो समरी रिकॉर्ड करें और 1.5x स्पीड पर सुनकर छूटा हुआ 1 पॉइंट लिख लें। Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "created_at": "2026-11-29T22:28:22+00:00"
     }
   ],
-  "visuals": []
+  "visuals": [
+    {
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "source_id": "186965042"
+    }
+  ]
 }
