@@ -1,7 +1,7 @@
 {
   "version": 1,
   "niche": "tech and AI tips for students",
-  "updated_at": "2026-11-28T22:24:50+00:00",
+  "updated_at": "2026-11-29T00:37:12+00:00",
   "topics": [
     {
       "topic": "Turn Messy Lecture Notes into an Anki Cloze Deck in 60 Seconds",
@@ -332,15 +332,20 @@
       "status": "uploaded",
       "video_id": "UrEBPub2kZ8",
       "privacy_status": "public"
+    },
+    {
+      "topic": "The 5-Minute Blind Struggle Rule for Numerical Problem Solving",
+      "angle": "Peeking at solutions within 60 seconds builds false fluency; enduring an unassisted 5-minute struggle is what actually trains panic resilience in exam halls.",
+      "why_it_matters": "Eliminates the trap where you nod along to textbook solutions but freeze completely during unseen mock test problems.",
+      "concrete_detail": "Set a timer for 300 seconds; you must write down the given variables and at least two formula attempts before touching the answer key.",
+      "created_at": "2026-11-29T00:18:17+00:00",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "status": "uploaded",
+      "video_id": "MtYxO4B_xE0",
+      "privacy_status": "public"
     }
   ],
   "scripts": [
-    {
-      "topic": "Turn Messy Lecture Notes into an Anki Cloze Deck in 60 Seconds",
-      "text": "Instead of asking AI for conversational flashcards you have to manually retype, force it to output exact Cloze. Eliminates the tedious 45-minute friction of making active-recall cards without sacrificing card quality. The trick is simple: Prompt the model to use the exact syntax '{{c1::hidden answer}}' formatted as semicolon-separated lines, then save as a .txt file and use File > Import in Anki. Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
-      "niche": "tech and AI tips for students",
-      "created_at": "2026-11-08T19:06:19+00:00"
-    },
     {
       "topic": "One free tool that replaces three tech and AI tips apps",
       "text": "Consolidating tools beats adding another app, because your notes stay in one searchable place. Every extra app adds a place to lose notes and a subscription to forget. The trick is simple: Pick a single free notes app, import two old documents, and delete the duplicate shortcuts. Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
@@ -514,6 +519,12 @@
       "text": "किताबों को पीले रंग से पोतने से कोई बात दिमाग में नहीं बैठती। जब आप हाइलाइटर चलाते हैं, तो दिमाग को सिर्फ पहचान होने का झूठा भ्रम मिलता है। असली याददाश्त तब बनती है जब दिमाग को मेहनत करके जानकारी वापस खींचनी पड़े। पैराग्राफ पढ़ते ही उसके साइड मार्जिन में क्या, क्यों या कैसे से शुरू होने वाला 1 सवाल लिखें और दोहराते समय टेक्स्ट को हाथ से ढककर जवाब दें। पूरा पन्ना दोबारा पढ़ना रिवीजन नहीं है। मार्जिन का एक सवाल पन्ने को एक्टिव टेस्ट बना देता है। आज ही हाइलाइटर छोड़ें और अगले पैराग्राफ के बगल में अपना पहला सवाल लिखें।.",
       "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
       "created_at": "2026-11-28T22:24:50+00:00"
+    },
+    {
+      "topic": "The 5-Minute Blind Struggle Rule for Numerical Problem Solving",
+      "text": "Checking textbook solutions after sixty seconds creates an illusion of understanding that shatters in exam halls. When you peek early, your brain confuses recognition with actual mastery. Real problem-solving requires friction. When you get stuck, set a timer for 300 seconds; you must write down the given variables and at least two formula attempts before touching the answer key. This unassisted struggle rewires how your nervous system handles sudden mental blocks. Sitting in silence does not count as effort; only active pen-to-paper attempts build panic resilience under pressure. Open your current numerical assignment right now, pick one problem you avoided, and start your five-minute countdown.",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "created_at": "2026-11-29T00:37:12+00:00"
     }
   ],
   "visuals": []
