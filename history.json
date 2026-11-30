@@ -1,7 +1,7 @@
 {
   "version": 1,
   "niche": "tech and AI tips for students",
-  "updated_at": "2026-11-30T20:08:55+00:00",
+  "updated_at": "2026-11-30T23:54:25+00:00",
   "topics": [
     {
       "topic": "Turn Messy Lecture Notes into an Anki Cloze Deck in 60 Seconds",
@@ -387,15 +387,20 @@
       "status": "uploaded",
       "video_id": "Xg3wE_31mAs",
       "privacy_status": "public"
+    },
+    {
+      "topic": "The 'Why-Wrong' Flashcard Rule for MCQ Exams",
+      "angle": "Most students only memorize right answers; writing one-line explanations for every distractor builds the pattern recognition that negative-marking exams actually test.",
+      "why_it_matters": "Turns passive MCQ practice into active concept discrimination, directly reducing negative marks in NEET, JEE, and UPSC Prelims.",
+      "concrete_detail": "For every practice MCQ, create a flashcard with the stem on front; on back: correct answer plus one-sentence reason why EACH wrong option fails.",
+      "created_at": "2026-11-30T23:48:37+00:00",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "status": "uploaded",
+      "video_id": "1be0l0hxMQA",
+      "privacy_status": "public"
     }
   ],
   "scripts": [
-    {
-      "topic": "कॉर्न स्टार्च से नॉन-न्यूटोनियन फ्लूइड बनाकर 'इम्पैक्ट प्रोटेक्शन' टेस्ट करना",
-      "text": "अधिकांश वीडियो केवल 'ओबलक' बनाना दिखाते हैं, लेकिन यह बताता है कि 2:1 अनुपात (कॉर्न स्टार्च:पानी) और अचानक. छात्र 60 सेकंड में एक सस्ता, दोहराने योग्य लैब सेटअप सीखते हैं जो शियर-थिकनिंग फ्लूइड के वास्तविक इंजीनियरिंग एप्लिकेशन (बॉडी आर्मर, स्पोर्ट्स गियर) को तुरंत डेमो करता है। The trick is simple: ठीक 200 ग्राम कॉर्न स्टार्च में 100 मिली पानी मिलाएं; मिश्रण को 2 सेकंड में उंगली से पंच करें (ठोस महसूस होगा) बनाम 5 सेकंड में धीरे डुबोएं (तरल बहेगा)। Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
-      "niche": "science facts, friction, inventions, theories, and discoveries for Indian audiences",
-      "created_at": "2026-11-10T15:39:29+00:00"
-    },
     {
       "topic": "The DIY Friction Coefficient Test: How to Check if Your Notebook Will Survive OMR Scans",
       "text": "Your notebook might fail an OMR scan Paper fiber alignment decides whether sheets tear or smear under high-speed scanner rollers. Grab a one-rupee coin, roll it firmly along the page edge, and time the slide — if it takes longer than two seconds the fibers hold together and the sheet survives the scan. Most students blame the scanner when the real culprit is cheap paper with loose grain. Test your notebook today with a coin and swap to a slower-slide pad before your next OMR exam.",
@@ -569,6 +574,12 @@
       "text": "सिली मिस्टेक्स ज्ञान की कमी से नहीं बल्कि दिमाग के ऑटोपायलट मोड से होती हैं, जिसे उंगली और. मॉक टेस्ट में बिना नया पढ़े सिर्फ अनजाने में होने वाली 3-4 गलतियों को रोककर 10 से 15 नेगेटिव मार्क्स बचाए जा सकते हैं। The trick is simple: सवाल में छिपे 'NOT', 'INCORRECT' शब्दों और फाइनल कैलकुलेशन यूनिट पर पेन की निब रखकर फुसफुसाकर बोलना। Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
       "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
       "created_at": "2026-11-30T20:08:55+00:00"
+    },
+    {
+      "topic": "The 'Why-Wrong' Flashcard Rule for MCQ Exams",
+      "text": "You memorize right answers, but negative marking tests wrong ones. Most practice sheets reward you for recognizing the right option. Negative marking punishes the blur between similar ideas. For every practice MCQ, create a flashcard with the stem on front. On the back, write the correct answer plus a one-sentence reason why each wrong option fails. This is not extra writing; it is concept discrimination. The testing effect shows that retrieving an explanation strengthens memory more than rereading. The common mistake is copying the solution without naming the error. Right now, take one MCQ you missed, make the four-option flashcard, and mark the trap.",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "created_at": "2026-11-30T23:54:25+00:00"
     }
   ],
   "visuals": []
