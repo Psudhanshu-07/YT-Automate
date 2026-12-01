@@ -1,7 +1,7 @@
 {
   "version": 1,
   "niche": "tech and AI tips for students",
-  "updated_at": "2026-11-30T23:54:25+00:00",
+  "updated_at": "2026-12-01T05:43:49+00:00",
   "topics": [
     {
       "topic": "Turn Messy Lecture Notes into an Anki Cloze Deck in 60 Seconds",
@@ -398,15 +398,20 @@
       "status": "uploaded",
       "video_id": "1be0l0hxMQA",
       "privacy_status": "public"
+    },
+    {
+      "topic": "Turn one lecture into a motivation, mindset, discipline, resilience cheat sheet in 15 minutes",
+      "angle": "Compressing a lecture into ten lines forces the decisions that plain re-reading skips.",
+      "why_it_matters": "A one-page summary is faster to review before an exam than a full transcript.",
+      "concrete_detail": "Write 10 lines: five facts, three definitions, and two open questions from today's lecture.",
+      "created_at": "2026-12-01T05:37:33+00:00",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "status": "uploaded",
+      "video_id": "uk1fqkjwkv0",
+      "privacy_status": "public"
     }
   ],
   "scripts": [
-    {
-      "topic": "The DIY Friction Coefficient Test: How to Check if Your Notebook Will Survive OMR Scans",
-      "text": "Your notebook might fail an OMR scan Paper fiber alignment decides whether sheets tear or smear under high-speed scanner rollers. Grab a one-rupee coin, roll it firmly along the page edge, and time the slide — if it takes longer than two seconds the fibers hold together and the sheet survives the scan. Most students blame the scanner when the real culprit is cheap paper with loose grain. Test your notebook today with a coin and swap to a slower-slide pad before your next OMR exam.",
-      "niche": "science facts, friction, inventions, theories, and discoveries for Indian audiences",
-      "created_at": "2026-11-10T18:25:58+00:00"
-    },
     {
       "topic": "शार्पनर में पेंसिल नहीं शार्पनर घुमाएं: टॉर्शनल स्ट्रेस से लेड टूटना रोकें",
       "text": "पेंसिल घुमाने से ग्रेफाइट कोर पर आंतरिक मरोड़ (torsional shear) पैदा होती है, जबकि कटर घुमाने से ब्लेड. लिखते समय लेड की नोक बार-बार अंदर से चटककर टूटने की समस्या तुरंत खत्म होती है और पेंसिल दोगुनी चलती है। The trick is simple: पेंसिल को एक हाथ में 180 डिग्री स्थिर रखें और शार्पनर को क्लॉकवाइज केवल 90-डिग्री के छोटे स्ट्रोक्स में घुमाएं। Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
@@ -580,6 +585,12 @@
       "text": "You memorize right answers, but negative marking tests wrong ones. Most practice sheets reward you for recognizing the right option. Negative marking punishes the blur between similar ideas. For every practice MCQ, create a flashcard with the stem on front. On the back, write the correct answer plus a one-sentence reason why each wrong option fails. This is not extra writing; it is concept discrimination. The testing effect shows that retrieving an explanation strengthens memory more than rereading. The common mistake is copying the solution without naming the error. Right now, take one MCQ you missed, make the four-option flashcard, and mark the trap.",
       "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
       "created_at": "2026-11-30T23:54:25+00:00"
+    },
+    {
+      "topic": "Turn one lecture into a motivation, mindset, discipline, resilience cheat sheet in 15 minutes",
+      "text": "Compressing a lecture into ten lines forces the decisions that plain re-reading skips. A one-page summary is faster to review before an exam than a full transcript. The trick is simple: Write 10 lines: five facts, three definitions, and two open questions from today's lecture. Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "created_at": "2026-12-01T05:43:49+00:00"
     }
   ],
   "visuals": []
