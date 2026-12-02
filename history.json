@@ -1,7 +1,7 @@
 {
   "version": 1,
   "niche": "tech and AI tips for students",
-  "updated_at": "2026-12-02T04:09:50+00:00",
+  "updated_at": "2026-12-02T08:33:17+00:00",
   "topics": [
     {
       "topic": "Turn Messy Lecture Notes into an Anki Cloze Deck in 60 Seconds",
@@ -431,15 +431,20 @@
       "status": "uploaded",
       "video_id": "-cOu9J6L6cs",
       "privacy_status": "public"
+    },
+    {
+      "topic": "Cover-Copy-Compare: The 3-Column Drill to Lock In Formulas",
+      "angle": "Rote copying lets your brain cruise on visual autopilot; forcing an immediate cover-and-write exposes fragile recall within 5 seconds.",
+      "why_it_matters": "Eliminates sign errors and forgotten subscripts in complex formulas without wasting hours on passive re-reading.",
+      "concrete_detail": "Fold an A4 sheet into three vertical columns labeled 'Target', 'Cover & Write', and 'Verify', running a maximum of 3 cycles per formula.",
+      "created_at": "2026-12-02T08:25:40+00:00",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "status": "uploaded",
+      "video_id": "SW6U2AuUS_A",
+      "privacy_status": "public"
     }
   ],
   "scripts": [
-    {
-      "topic": "Desk friction test with phone accelerometer",
-      "text": "Use a phone's built‑in accelerometer to quantify desk friction and predict slippage without buying extra tools. Students can quickly identify slippery desks and fix them, preventing accidents and saving money. The trick is simple: Place the phone flat on the desk, tilt it from 0° to 45° while recording acceleration, then note the tilt angle where motion starts to calculate the static friction coefficient. Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
-      "niche": "science facts, friction, inventions, theories, and discoveries for Indian audiences",
-      "created_at": "2026-11-12T01:32:23+00:00"
-    },
     {
       "topic": "Stop revising science facts, friction, inventions the hard way: try one-pass recall",
       "text": "Writing what you remember before opening the notes exposes gaps in five minutes. Recall practice finds the two facts you actually failed to learn. The trick is simple: Set a 5-minute timer, write everything you remember on one page, then check only what you missed. Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
@@ -613,12 +618,13 @@
       "text": "पढ़ाई में मन न लगना इच्छाशक्ति की कमी नहीं बल्कि आँखों की अनियंत्रित गति है, जिसे 30 सेकंड. किताब खोलते ही शुरुआती 10-15 मिनट में होने वाले भटकाव को रोककर दिमाग को तुरंत डीप-वर्क मोड में लाता है। The trick is simple: पढ़ाई शुरू करने से ठीक पहले पेन की टिप या दीवार पर एक बिंदु चुनकर 30 सेकंड तक बिना नजर हटाए एकटक देखें। Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
       "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
       "created_at": "2026-12-02T04:09:50+00:00"
+    },
+    {
+      "topic": "Cover-Copy-Compare: The 3-Column Drill to Lock In Formulas",
+      "text": "Your brain skips the hard part when you just copy. Rote copying lets your mind run on visual autopilot. Cover‑and‑write forces an immediate recall test that exposes fragile memory within five seconds. Fold an A4 sheet into three vertical columns labeled 'Target', 'Cover & Write', and 'Verify', running a maximum of 3 cycles per formula. Most learners repeat the sheet endlessly, thinking more cycles equal mastery, but extra rounds only reinforce errors. Tonight, grab a sheet, set a timer for five minutes, and run the three‑column drill on one formula.",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "created_at": "2026-12-02T08:33:17+00:00"
     }
   ],
-  "visuals": [
-    {
-      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
-      "source_id": "186965042"
-    }
-  ]
+  "visuals": []
 }
