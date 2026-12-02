@@ -1,7 +1,7 @@
 {
   "version": 1,
   "niche": "tech and AI tips for students",
-  "updated_at": "2026-12-02T13:11:01+00:00",
+  "updated_at": "2026-12-02T15:35:54+00:00",
   "topics": [
     {
       "topic": "Turn Messy Lecture Notes into an Anki Cloze Deck in 60 Seconds",
@@ -453,15 +453,20 @@
       "status": "uploaded",
       "video_id": "BxhXZSH6qCE",
       "privacy_status": "public"
+    },
+    {
+      "topic": "The 'Trap-Label' Error Log: Name the MCQ Distractor Type, Not Just the Mistake",
+      "angle": "Most error logs record *what* you got wrong; this one forces you to classify *which trap* caught you so the pattern becomes visible and preventable.",
+      "why_it_matters": "Indian competitive exams (JEE, NEET, UPSC, CAT) reuse the same 8–10 distractor patterns; labeling them turns random errors into a targeted defence list.",
+      "concrete_detail": "Use a 4-column sheet: Question ID | My Answer | Correct Answer | Trap Label (pick from: Unit Mismatch, Half-True/Half-False, Extreme Word, Scope Shift, Calculation Bait, Opposite Sign, Familiarity Lure, Assumption Gap).",
+      "created_at": "2026-12-02T15:32:58+00:00",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "status": "uploaded",
+      "video_id": "cUQhBnwL-ng",
+      "privacy_status": "public"
     }
   ],
   "scripts": [
-    {
-      "topic": "Use a dryer sheet to eliminate static cling on loose‑leaf pages",
-      "text": "A dryer sheet’s anti‑static coating instantly removes charge, keeping pages flat. Students can prevent pages from sticking together, avoiding missed lines and smudged notes during exams. The trick is simple: Rub a used dryer sheet on the back of each loose‑leaf page for 3 seconds before stacking. Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
-      "niche": "science facts, friction, inventions, theories, and discoveries for Indian audiences",
-      "created_at": "2026-11-12T18:51:44+00:00"
-    },
     {
       "topic": "Turn one lecture into a science facts, friction, inventions cheat sheet in 15 minutes",
       "text": "Compressing a lecture into ten lines forces the decisions that plain re-reading skips. A one-page summary is faster to review before an exam than a full transcript. The trick is simple: Write 10 lines: five facts, three definitions, and two open questions from today's lecture. Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
@@ -635,7 +640,18 @@
       "text": "Writing what you remember before opening the notes exposes gaps in five minutes. Recall practice finds the two facts you actually failed to learn. The trick is simple: Set a 5-minute timer, write everything you remember on one page, then check only what you missed. Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
       "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
       "created_at": "2026-12-02T13:11:01+00:00"
+    },
+    {
+      "topic": "The 'Trap-Label' Error Log: Name the MCQ Distractor Type, Not Just the Mistake",
+      "text": "Most error logs record *what* you got wrong; this one forces you to classify *which trap* caught you. Indian competitive exams (JEE, NEET, UPSC, CAT) reuse the same 8–10 distractor patterns; labeling them turns random errors into a targeted defence list. The trick is simple: Use a 4-column sheet: Question ID | My Answer | Correct Answer | Trap Label (pick from: Unit Mismatch, Half-True/Half-False, Extreme Word, Scope Shift, Calculation Bait, Opposite Sign, Familiarity Lure, Assumption Gap). Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it.",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "created_at": "2026-12-02T15:35:54+00:00"
     }
   ],
-  "visuals": []
+  "visuals": [
+    {
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "source_id": "186965042"
+    }
+  ]
 }
