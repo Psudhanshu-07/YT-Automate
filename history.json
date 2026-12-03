@@ -1,7 +1,7 @@
 {
   "version": 1,
   "niche": "tech and AI tips for students",
-  "updated_at": "2026-12-03T08:54:33+00:00",
+  "updated_at": "2026-12-03T13:09:58+00:00",
   "topics": [
     {
       "topic": "Turn Messy Lecture Notes into an Anki Cloze Deck in 60 Seconds",
@@ -475,15 +475,20 @@
       "status": "uploaded",
       "video_id": "isUgjX_XFxY",
       "privacy_status": "public"
+    },
+    {
+      "topic": "One keyboard-level motivation, mindset, discipline, resilience habit you can learn today",
+      "angle": "Learning three shortcuts beats installing another productivity extension.",
+      "why_it_matters": "Three shortcuts save a few seconds hundreds of times per week.",
+      "concrete_detail": "Learn Ctrl/Cmd+L, Ctrl/Cmd+Shift+T and Ctrl/Cmd+F, and use them for one full study session.",
+      "created_at": "2026-12-03T13:07:08+00:00",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "status": "uploaded",
+      "video_id": "qckYbFy-f38",
+      "privacy_status": "public"
     }
   ],
   "scripts": [
-    {
-      "topic": "रबर बैंड से पेन ग्रिप बढ़ाएं: 30% अधिक फ्रिक्शन, हाथ नहीं थकेंगे",
-      "text": "अधिकतर छात्र पेन स्लिप रोकने के लिए ग्रिप टेप खरीदते हैं, जबकि एक साधारण रबर बैंड वही काम. लंबे लिखने के सत्र में कलाई दर्द 40% कम होता है और लिखावट सुसंगत रहती है। The trick is simple: 2 mm चौड़ा रबर बैंड पेन टिप से 10 mm पीछे लपेटें; स्थैतिक फ्रिक्शन गुणांक 0.35 से 0.45 तक बढ़ता है। Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
-      "niche": "science facts, friction, inventions, theories, and discoveries for Indian audiences",
-      "created_at": "2026-11-13T15:22:00+00:00"
-    },
     {
       "topic": "The 10-minute science facts, friction, inventions reset that fixes a messy week",
       "text": "Spending ten minutes organising notes and files on Sunday beats an hour of re-reading later. A small weekly reset removes the daily friction that eats study time. The trick is simple: Block 10 minutes, name one folder and one note file, and archive everything older than a week. Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
@@ -657,6 +662,12 @@
       "text": "यह बताता है कि आप असल में क्या भूल चुके हैं, न कि सिर्फ दोहराना। रिवीजन समय 40% कम करता है क्योंकि आप केवल गैप्स भरते हैं। The trick is simple: 5 मिनट का टाइमर, एक खाली A4 शीट, फिर हरे पेन से गैप भरें। Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
       "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
       "created_at": "2026-12-03T08:54:33+00:00"
+    },
+    {
+      "topic": "One keyboard-level motivation, mindset, discipline, resilience habit you can learn today",
+      "text": "Learning three shortcuts beats installing another productivity extension. Three shortcuts save a few seconds hundreds of times per week. The trick is simple: Learn Ctrl/Cmd+L, Ctrl/Cmd+Shift+T and Ctrl/Cmd+F, and use them for one full study session. Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "created_at": "2026-12-03T13:09:58+00:00"
     }
   ],
   "visuals": [
