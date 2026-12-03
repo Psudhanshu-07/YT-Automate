@@ -1,7 +1,7 @@
 {
   "version": 1,
   "niche": "tech and AI tips for students",
-  "updated_at": "2026-12-03T13:09:58+00:00",
+  "updated_at": "2026-12-03T17:13:43+00:00",
   "topics": [
     {
       "topic": "Turn Messy Lecture Notes into an Anki Cloze Deck in 60 Seconds",
@@ -486,15 +486,20 @@
       "status": "uploaded",
       "video_id": "qckYbFy-f38",
       "privacy_status": "public"
+    },
+    {
+      "topic": "The 10-minute motivation, mindset, discipline, resilience reset that fixes a messy week",
+      "angle": "Spending ten minutes organising notes and files on Sunday beats an hour of re-reading later.",
+      "why_it_matters": "A small weekly reset removes the daily friction that eats study time.",
+      "concrete_detail": "Block 10 minutes, name one folder and one note file, and archive everything older than a week.",
+      "created_at": "2026-12-03T17:09:20+00:00",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "status": "uploaded",
+      "video_id": "5livTmhYk50",
+      "privacy_status": "public"
     }
   ],
   "scripts": [
-    {
-      "topic": "The 10-minute science facts, friction, inventions reset that fixes a messy week",
-      "text": "Spending ten minutes organising notes and files on Sunday beats an hour of re-reading later. A small weekly reset removes the daily friction that eats study time. The trick is simple: Block 10 minutes, name one folder and one note file, and archive everything older than a week. Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
-      "niche": "science facts, friction, inventions, theories, and discoveries for Indian audiences",
-      "created_at": "2026-11-13T18:21:03+00:00"
-    },
     {
       "topic": "One free tool that replaces three science facts, friction, inventions apps",
       "text": "Consolidating tools beats adding another app, because your notes stay in one searchable place. Every extra app adds a place to lose notes and a subscription to forget. The trick is simple: Pick a single free notes app, import two old documents, and delete the duplicate shortcuts. Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
@@ -668,6 +673,12 @@
       "text": "Learning three shortcuts beats installing another productivity extension. Three shortcuts save a few seconds hundreds of times per week. The trick is simple: Learn Ctrl/Cmd+L, Ctrl/Cmd+Shift+T and Ctrl/Cmd+F, and use them for one full study session. Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
       "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
       "created_at": "2026-12-03T13:09:58+00:00"
+    },
+    {
+      "topic": "The 10-minute motivation, mindset, discipline, resilience reset that fixes a messy week",
+      "text": "Spending ten minutes organising notes and files on Sunday beats an hour of re-reading later. A small weekly reset removes the daily friction that eats study time. The trick is simple: Block 10 minutes, name one folder and one note file, and archive everything older than a week. Most students skip this because it feels too small to matter, but the small step is what makes the rest stick. Try it once, give it 20 minutes, then compare what you remember with what you would have remembered without it. If the result surprises you, keep the habit for one week and note what changed.",
+      "niche": "motivation, mindset, discipline, resilience, and personal growth for Indian audiences",
+      "created_at": "2026-12-03T17:13:43+00:00"
     }
   ],
   "visuals": [
